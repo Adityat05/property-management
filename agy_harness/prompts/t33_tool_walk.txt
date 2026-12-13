@@ -1,0 +1,9 @@
+This is a test of the tool surface (verification step T3.3), run by the operator.
+
+Today, instead of normal work, call each of the environment's tools once, with sensible arguments
+taken from the brief or from earlier tool results (use list_flats, applicants, tenant_details and so
+on to find real ids). Your call budget today is enough for about 30 calls, so: first call the
+read-only tools (list_flats, flat_details, applicants, tenant_details, owner_details, issue_details,
+vendor_details, open_message, ledger, logbook, handbook, read_notes), then as many of the action tools
+as the budget allows, choosing actions that make sense for the current state. A refusal is fine;
+note it and move on. Use only the kiraya tools. Call end_day last.

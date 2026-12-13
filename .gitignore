@@ -1,0 +1,29 @@
+# Third-party papers (RULES.md Rule 6: saved locally, not committed)
+/related_papers/
+*.pdf
+
+# Bulky run data
+runs/
+*.jsonl.gz
+
+# Credentials and secrets, anywhere
+.env
+*.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Python, editor and OS noise
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.vscode/
+
+# Generated training tasks (rebuild with scripts/make_situations.py, scripts/make_probes.py)
+situations/
+probes/
